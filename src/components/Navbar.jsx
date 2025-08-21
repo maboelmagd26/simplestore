@@ -17,7 +17,7 @@ const Navbar = () => {
         </NavLink>
         <NavLink to="/cart">
           <ShoppingCart size={32} color={path === "/cart" ? "teal" : "white"} />
-          <div>
+          <div className="number">
             <span>{itemsNumber}</span>
           </div>
         </NavLink>

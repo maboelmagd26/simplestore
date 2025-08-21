@@ -22,12 +22,12 @@
   margin-left: 20px;
   font-size: 25px;
 }
-div {
+.number {
   display: inline;
   justify-content: center;
   align-items: center;
 }
-div span {
+.number span {
   border-radius: 50%;
   background-color: red;
   position: relative;
